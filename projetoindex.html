@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTech Dash</title>
+    <link rel="stylesheet" href="projetostyle.css" />
+</head>
+<body>
+    <div class="cards-container">
+    <div class="card">
+  <h1>🚀 EduTech Dash 🚀</h1>
+
+    <div class="input-aluno"> 
+    <form id="formCadastro" onsubmit="cadastrarAluno(event)">
+    <h2>Cadastre aqui o aluno:</h2>
+  <label for="nome">Nome do aluno</label>
+  <input id="nome" type="text" placeholder="Digite o nome completo do aluno" required/>
+
+    <label for="responsavel">Nome do responsável:</label>
+    <input type="text" id="responsavel" placeholder="Digite o nome completo do responsável" required/>
+
+    <label for="email">E-mail do responsável:</label>
+    <input type="email" id="email" placeholder="Digite o e-mail do responsável" />
+
+    <label for="telefone">Telefone do responsável:</label>
+    <input type="tel" id="telefone" placeholder="Digite o telefone do responsável" />
+
+<button type ="submit">Cadastrar Aluno!📝</button>
+</div>
+</form>
+
+    <div class="input-notas">
+    <form id="formBoletim" onsubmit="gerarBoletim(event)">
+    <h2>Cadastre aqui notas e frequência:</h2>
+
+<label for="nota1">Digite a nota da prova 01 (Peso 2):</label>
+            <input type="number" id="nota1" placeholder="0.0" required />
+
+            <label for="nota2">Digite a nota da prova 02 (Peso 3):</label>
+            <input type="number" id="nota2" placeholder="0.0" required />
+
+            <label for="nota3">Digite a nota da prova 03 (Peso 5):</label>
+            <input type="number" id="nota3" placeholder="0.0" required />
+
+            <label for="frequencia">Digite a frequência do aluno (%):</label>
+            <input type="number" id="frequencia" placeholder="0.0" required />
+
+<button type="submit">Gerar Boletim!📋</button>
+</form>
+
+</div>
+
+<div class="boletim">
+    <h2>Boletim do Aluno</h2>
+
+<div id="resultado"></div>
+
+</div>
+
+    </div>
+
+<div class="card">
+
+    <h2>Busque um aluno 🔍</h2>
+
+  <form onsubmit="filtrarAlunos(event)">
+    <input type="text" id="busca" placeholder="Buscar aluno..." />
+    <button type="submit">Filtrar</button>
+  </form>
+  
+  <div class="painel-listagem">
+    <h2>Lista de Alunos Cadastrados</h2>
+      <table id="tabela-alunos">
+  </table>
+
+  <div class="game">
+  <h2>Desafio Matemático 🎯</h2>
+  <h3>Teste suas habilidades matemáticas e ganhe pontos na nota!</h3>
+  <button onclick="desafioMatematico()">Iniciar desafio</button>
+  <div id="resultadoDesafio"></div>
+
+</div>
+
+</div>
+
+</body>
+
+<script src="projetoscript.js"></script>
+
+</html>
